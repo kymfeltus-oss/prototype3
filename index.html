@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecuraFAITH-AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap">
+  <style>
+    ::-webkit-scrollbar { display: none; }
+    * { font-family: 'Inter', sans-serif; }
+    .animated-gradient {
+      background: linear-gradient(-45deg, #FFFFFF, #F8FAFC, #F1F5F9, #F8FAFC);
+      background-size: 400% 400%;
+      animation: gradientShift 8s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .logo-glow { filter: drop-shadow(0 0 30px rgba(59,130,246,.3)); }
+    .text-shadow { text-shadow: 0 2px 20px rgba(0,0,0,.1); }
+    .scale-on-click { transition: transform .2s ease; }
+    .scale-on-click:active { transform: scale(.97); }
+  </style>
+</head>
+<body class="animated-gradient min-h-screen flex items-center justify-center overflow-hidden">
+  <main class="flex flex-col items-center justify-center space-y-8 sm:space-y-10 px-4 py-12 text-center w-full max-w-3xl">
+    <div class="w-28 sm:w-44 md:w-56 logo-glow mx-auto">
+      <svg viewBox="0 0 200 200" class="w-full h-auto" aria-label="SecuraFAITH-AI logo">
+        <defs>
+          <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6"/>
+            <stop offset="100%" stop-color="#9333EA"/>
+          </linearGradient>
+        </defs>
+        <path d="M100 20 L160 60 L160 140 L100 180 L40 140 L40 60 Z" fill="url(#logoGradient)" stroke="white" stroke-width="3"></path>
+        <rect x="90" y="60" width="20" height="80" fill="white" rx="2"></rect>
+        <rect x="70" y="80" width="60" height="20" fill="white" rx="2"></rect>
+        <circle cx="100" cy="45" r="8" fill="white"></circle>
+        <circle cx="100" cy="155" r="6" fill="white" opacity="0.8"></circle>
+      </svg>
+    </div>
+
+    <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-slate-800 tracking-wide md:tracking-wider text-shadow">
+      SecuraFAITH-AI
+    </h1>
+
+    <p class="text-base sm:text-lg md:text-2xl text-slate-600 leading-relaxed max-w-md sm:max-w-xl mx-auto text-shadow">
+      First AI-Powered ERP System for Ministries &amp; Churches
+    </p>
+
+    <div>
+      <a href="login.html" class="scale-on-click group relative inline-block px-6 sm:px-10 md:px-14 py-3 sm:py-4 md:py-5 text-white text-base sm:text-lg md:text-xl font-semibold rounded-full shadow-lg hover:shadow-xl transition transform hover:scale-105 bg-gradient-to-r from-blue-500 to-purple-600">
+        <span class="relative z-10 tracking-wide">Enter</span>
+        <span class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 rounded-full transition-opacity"></span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
